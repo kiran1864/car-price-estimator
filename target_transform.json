@@ -1,0 +1,4 @@
+{
+    "transformation": "log1p",
+    "inverse_transformation": "expm1"
+}
